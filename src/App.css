@@ -1,0 +1,87 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #f0f2f5;
+}
+.App {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  
+}
+
+.card {
+  width: 260px;
+  padding: 20px;
+  border-radius: 15px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #e2e2e2;
+  margin-bottom: 10px;
+}
+
+.pfp-name {
+  margin: 10px 0 5px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.pfp-desc {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.icon {
+  font-size: 20px;
+  height: 18px;
+  padding: 10px;
+  border-radius: 50%;
+  background: #f3f3f3;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.icon:hover {
+  background: #e2e2e2;
+  transform: scale(1.1);
+}
+
+.btn {
+  padding: 12px;
+  background: #3b54c4;
+  width: 50%;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #1e1d8f;
+}
